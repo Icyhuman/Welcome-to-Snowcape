@@ -1,4 +1,7 @@
+const jcomment=document.getElementById("jcomment")
+
 function byebye(img){
+    jcomment.textContent=""
     console.log('removing image')
     let image=img
     image.classList.add("boxgo")
@@ -15,9 +18,11 @@ function pinclick(pin, link, comment=0){
     box.style.transformOrigin=pin.style.left+" "+pin.style.top
     box.style.display="block"
     pin.src="imgs/gpin.png"
+    jcomment.textContent=comments[comment]
     console.log(comments[comment])
 }
 function howbtn(link){
+    jcomment.textContent="I really like that ice cream picture I put in the bottom corner lol."
     console.log('Displaying image: '+link)
     let box=document.getElementById("box")
     box.style.transformOrigin="1100px 50px"
