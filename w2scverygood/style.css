@@ -156,8 +156,13 @@ div.mapbox{
 }
 
 div.speech{
-    width: 853px; height: 271px; margin: auto;
+    width: 1280px; height: 271px; margin: auto;
     position: relative;
+    display: flex;
+}
+#preloadbtn{
+    top: 670px; left: 950px; width: 300px; position: absolute; 
+    cursor:url(imgs/cursorh.png) 9 0, auto;z-index: 2; font-size: 14px; padding: 3px; border-radius: 20px;
 }
 
 div.cont{

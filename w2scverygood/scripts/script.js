@@ -22,7 +22,7 @@ function pinclick(pin, link, comment=0){
     console.log(comments[comment])
 }
 function howbtn(link){
-    jcomment.textContent="I really like that ice cream picture I put in the bottom corner lol."
+    jcomment.textContent="The 'How to use map' button was made during my 'draw all the site assets in-game' phase. It's a bit wonky, but I also find it kinda charming"
     console.log('Displaying image: '+link)
     let box=document.getElementById("box")
     box.style.transformOrigin="1100px 50px"
