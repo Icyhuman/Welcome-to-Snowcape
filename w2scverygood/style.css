@@ -209,7 +209,7 @@ img.boxgo{
 }
 .explorer{
     position: absolute;
-    max-height: calc((100vh - 225px) / 4);
+    /*max-height: calc((100vh - 225px) / 4);*/
 }
 
 /*fashion.html fashion cool clothes style shine sc slash clothing design showcase*/

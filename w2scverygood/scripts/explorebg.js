@@ -15,7 +15,7 @@ let area=(window.innerWidth-1280)/2
 console.log(area)
 let varea=window.innerHeight
 console.log(area)
-
+/*
 let toppos=0
 let i = 0
 while(i<6){
@@ -39,21 +39,32 @@ while(i<12){
     toppos=toppos+explorers[i][1]
     i++
 }
+*/
 
-//Experimental, looked bad
-/*for(let i=2;i<12;i++){
+for(let i=0;i<12;i++){
     var explorer = document.createElement("img")
     explorer.classList.add("explorer")
     bgbox.append(explorer)
-    explorer.src="imgs/bg/"+explorers[i]
-    //explorer.style.maxHeight=varea/4+"px"
+    explorer.src="imgs/bg/"+explorers[i][0]
 
-    //Positioning
-    explorer.style.top=positions[(i-2)%5]/100*varea+"px"
-    //Weighted randomness to make explorers more likely to be on edges
-    let rlpos=Math.abs(((Math.random()+Math.random()+Math.random())/1.5)-1)*area
-    console.log(rlpos)
-    if(i<7){explorer.style.right=Math.abs(rlpos)+"px"}
-    else{explorer.style.left=rlpos+"px"}
-    explorer.style.transform="Rotate("+Math.random()*360+"deg)"
-}*/
+    let ms=Math.random()*4000+3000;
+    explorer.style.transitionDuration=ms+"ms"
+    let x =Math.random()*95
+    let y =Math.random()*95
+    explorer.style.left=x+"%"
+    explorer.style.top=y+"%"
+    explore(explorer)
+}
+
+function explore (explorer) {
+    console.log(explorer)
+    let ms=Math.random()*4000+3000;
+    explorer.style.transitionDuration=ms+"ms"
+    let x =Math.random()*95
+    let y =Math.random()*95
+    explorer.style.left=x+"%"
+    explorer.style.top=y+"%"
+    setTimeout(() => {
+        explore(explorer)
+    }, ms*1.2);
+}
