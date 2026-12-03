@@ -17,6 +17,10 @@ for(let i=0;i<12;i++){
     bgbox.append(explorer)
     explorer.src="imgs/bg/"+explorers[i]
 
+    //Randomize duration of animation to desynch explorers
+    let animDura=Math.random()*4000+8000;
+    explorer.style.animationDuration=animDura+"ms"
+
     //Random initial position
     let ms=Math.random()*2000+200;
     explorer.style.transitionDuration=ms+"ms"
