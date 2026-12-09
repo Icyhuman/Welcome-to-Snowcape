@@ -1,14 +1,12 @@
-//Background snow effect
+//Background explorers
 const explorers=["ehenry.png", "eione.png", "ejorgen2.png", "ejorgen3.png", "ekabuki.png", "emelba.png",
     "estatic.png", "etammy.png", "etangy.png", "etia.png", "ewillow.png", "ezucker.png"
 ]
-const positions=[0,18,36,54,72]
 const bgbox = document.createElement("div")
 bgbox.classList.add("ebgbox")
 document.body.append(bgbox)
 
 console.log(explorers.sort(()=>Math.random()<0.5))
-positions.sort(()=>Math.random()<0.5)
 
 //Create explorers
 for(let i=0;i<12;i++){
