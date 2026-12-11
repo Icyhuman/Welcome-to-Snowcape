@@ -1,7 +1,8 @@
 const jcomment=document.getElementById("jcomment")
 
 function byebye(img){
-    jcomment.textContent=""
+    let nindex = Math.floor(Math.random()*nomments.length)
+    jcomment.textContent=nomments[nindex]
     console.log('removing image')
     let image=img
     image.classList.add("boxgo")
@@ -132,4 +133,23 @@ const comments=["No comment yet",
     "I've been thinking about redesigning the main room for at least 5 years now, but I can never settle on an idea, so it's probably staying like this forever.",
     "I think the cityscape wall is really cool, so I've always wanted to make a penthouse. It took me weeks to plan the whole thing and aquire all the necessary furniture.",
     "I made Henry's yard pretty early on, so I wasn't that good at decorating yet. Do I really need to fix it? Henry just goes to the plaza to sing anyway, it's not like he spends time here."
+]
+const nomments = [
+    "If you liked that image, you're gonna love the next one",
+    "Jørgen fact: I didn't like leaving the speech bubble empty",
+    "So... How about this weather, huh?",
+    "I hope this map works fine on phones",
+    "I kinda miss how simple this whole site was back when it was just the map",
+    "Thank you for exploring my map",
+    "There are no screenshots from my basement. Never got around to finishing it",
+    "To remove the highlights on the map I screenshot it twice and merged the images",
+    "I only had the explorer outfit in 1 color lol. Still, the consistency isn't bad I suppose",
+    "Don't forget to pick up a I♥SC shirt at Able Sisters #AD",
+    "Use code 'ILOVESNAX' for 10% off at Zucker's Seaside Snax #sponsored",
+    "I love this game(in case you couldn't tell lol)",
+    "I miss the online multiplayer from New Leaf. One time, I had a full conversation with some random japanese guy entirely through emotes",
+    "Feel free to copy the code to make your own map, if you can figure out my messy code lol",
+    "I didn't rename the screenshots, so the file names are just the date they were taken",
+    "This little map slowly grew into Welcome To Snowcape. If you've ever thought about making your own website, don't be afraid to start small, just go for it",
+    "Jørgen fact: In games where your character has a last name, like the Sims, I usually name myself Jørgen Snowcape"
 ]
