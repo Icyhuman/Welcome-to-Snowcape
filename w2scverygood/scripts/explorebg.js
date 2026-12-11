@@ -2,6 +2,7 @@
 const explorers=["ehenry.png", "eione.png", "ejorgen2.png", "ejorgen3.png", "ekabuki.png", "emelba.png",
     "estatic.png", "etammy.png", "etangy.png", "etia.png", "ewillow.png", "ezucker.png"
 ]
+
 const bgbox = document.createElement("div")
 bgbox.classList.add("ebgbox")
 document.body.append(bgbox)

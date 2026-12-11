@@ -152,7 +152,7 @@ img.pin{
 
 div.mapbox{
     border-style: solid;background-color: lavender;border-width: 8px;border-color: rgb(65, 19, 109);width: 1280px; border-radius: 25px; margin: auto;
-    padding: 5px;
+    padding: 5px; padding-bottom: 0%;
 }
 
 div.speech{
@@ -168,7 +168,7 @@ div.speech{
 
 div.cont{
     position: relative; 
-    height: 760px; width: 1280px;  margin: auto;
+    height: 765px; width: 1280px;  margin: auto;
 }
 
 @keyframes pinhover{
