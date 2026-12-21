@@ -35,9 +35,9 @@ let images = ['screenshots/2026031019182200_c.jpg','screenshots/2021080818235400
 const imgarray=[]
 function preload(){
 console.log('Preloading images')
-    for(i in images){
+    for(let i of images){
         const img = new Image();
-        img.src = images[i];
+        img.src = i;
         imgarray.push(img)
     }
 

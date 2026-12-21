@@ -566,16 +566,16 @@
                 <div id="warpguy" style="position: absolute;display: none;z-index: 4;">
                     <div style="width: 359px;height: 171px;position: absolute;top: 140px;left: 520px;">
                             <img src="imgs/tourism/Sbubble.png" style="position: absolute;">
-                            <h1 id="sbtext" style="position: absolute; top: 17px; left: 59px; height: 100px; width: 265px; margin-top: 0px;text-align: center;">PAGE WARP!<br>WHEEEEEE!</h1>
+                            <h1 style="position: absolute; top: 17px; left: 59px; height: 100px; width: 265px; margin-top: 0px;text-align: center;">PAGE WARP!<br>WHEEEEEE!</h1>
                         </div>
                         <div id="warphead" style="height: 375px; width: 359px; position: absolute;top: 371px;left: 512px;transition-duration: 200ms;transform-origin: 50% 50%;scale: 0;">
-                            <div id="head" style="display: block;">
+                            <div style="display: block;">
                                 <img src="imgs/tourism/Head.png" alt="" style="position: absolute;"></img>
                                 <img src="imgs/tourism/Yap.png" style="position: absolute;" class="yapp">
                             </div>
-                            <img id="hair" src="imgs/tourism/Hair.png" alt="" style="position: absolute; display: block;">
-                            <img id="hat" src="imgs/tourism/Hat.png" alt="" style="position: absolute; display: block;">
-                            <img id="glasses" src="imgs/tourism/Glasses.png" alt="" style="position: absolute; display: block;">
+                            <img src="imgs/tourism/Hair.png" alt="" style="position: absolute; display: block;">
+                            <img src="imgs/tourism/Hat.png" alt="" style="position: absolute; display: block;">
+                            <img src="imgs/tourism/Glasses.png" alt="" style="position: absolute; display: block;">
                         </div>
                 </div>
             </div>
@@ -705,7 +705,7 @@
             },2000)
             setTimeout(() => {
                 lpages[pagenum].classList.remove("cbla");
-                if(!pagenum<1){lpages[pagenum-1].style.display="none"}
+                if(pagenum>=1){lpages[pagenum-1].style.display="none"}
                 pagenum=pagenum+1;
                 pageblock=0;
             },4000)}
@@ -718,7 +718,7 @@
             rpages[prev].classList.add("cbrb")
             rpages[prev].style.display="block"
             lpages[prev].classList.add("cblb")
-            if(!prev<1){console.log(prev);
+            if(prev>=1){console.log(prev);
                 lpages[prev-1].style.display="block"}
             setTimeout(() => {
                 lpages[prev].classList.remove("cblb");
@@ -746,7 +746,7 @@
                 console.log(rpages)
                 if(pagenum<rpages.length){
                 rpages[pagenum].style.display="none"}
-                if(!pagenum==0){
+                if(pagenum!==0){
                 lpages[pagenum-1].style.display="none"}
                 rpages[pnum].style.display="block"
                 lpages[pnum-1].style.display="block"
